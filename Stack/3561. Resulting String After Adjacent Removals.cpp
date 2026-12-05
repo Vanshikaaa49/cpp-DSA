@@ -7,7 +7,7 @@ public:
                 int d = abs(st.back() - c);
                 if (d == 1 || d == 25) {
                     st.pop_back();
-                    continue;
+                    continue; 
                 }
             }
             st.push_back(c);
