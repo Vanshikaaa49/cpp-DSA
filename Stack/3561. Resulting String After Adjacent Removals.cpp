@@ -1,4 +1,4 @@
-lass Solution {
+class Solution {
 public:
     string resultingString(string s) {
         string st;
